@@ -1,0 +1,54 @@
+.landing{--ink:#102446;--text:#435673;--line:#dce3ed;--accent:#135ed9;--bg:white;--soft:#edf4ff;margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Pretendard","Malgun Gothic",sans-serif;letter-spacing:-.035em;word-break:keep-all}
+.landing.dark{--ink:#eef4ff;--text:#bbcbe1;--line:#314366;--bg:#101b2d;--accent:#80b7ff;--soft:#1a2c46;color-scheme:dark}
+.landing :is(header>div:first-child,main,footer){width:min(1120px,89%);margin:auto}
+.landing header{border-bottom:1px solid var(--line);background:var(--bg)}
+.landing header>div:first-child,.landing footer,.landing nav,.intro aside div,.deep{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.landing header>div:first-child{height:76px}
+.landing a{text-decoration:none;color:inherit}
+.landing a:hover,.landing span,.landing small,.landing i,.landing sup,.landing .deep,.landing strong,.brief a,.case-section>a{color:var(--accent)}
+.landing nav,.landing .deep{font-size:14px;font-weight:650}
+.landing .brand{font-weight:800;font-size:19px}
+.landing button{cursor:pointer;background:var(--soft);color:var(--ink);border:0;padding:10px 16px;border-radius:7px;font-weight:bold}
+.landing #theme{display:grid;place-items:center;padding:8px;border-radius:50%}
+.landing svg{width:20px;height:20px}
+.landing .intro,.landing article{display:grid;grid-template-columns:2.3fr 1fr;gap:7%;align-items:center}
+.landing .intro{padding:clamp(60px,7vw,102px) 0}
+.landing small{font:bold 13px/1.6 Arial,sans-serif;letter-spacing:.07em}
+.landing h1{font-size:clamp(32px,4.25vw,59px);letter-spacing:-.07em;line-height:1.26;margin:18px 0 24px}
+.landing p,.landing aside div,.landing .metric,.landing footer{color:var(--text)}
+.landing p{margin:12px 0;font-size:17px;line-height:1.85}
+.landing aside{border-top:3px solid var(--accent);padding-top:20px}
+.landing aside b{display:block;margin-bottom:18px}
+.landing aside div{border-top:1px solid var(--line);padding:12px 0;font-size:15px}
+.landing em{font:600 14px Arial;letter-spacing:0}
+.landing h2{font-size:23px;margin:0;border-bottom:2px solid var(--ink);padding-bottom:16px}
+.landing sup{font:600 13px Arial}
+.landing article,.landing .cv section{padding:40px 0;border-bottom:1px solid var(--line)}
+.landing h3{font-size:clamp(22px,2.2vw,30px);margin:9px 0;line-height:1.4;letter-spacing:-.055em}
+.landing .deep{justify-content:start;margin-top:19px}
+.landing strong{display:block;font:bold clamp(37px,4vw,54px)/1.3 Arial;letter-spacing:-.055em;margin-bottom:8px}
+.landing .metric{padding-left:26px;border-left:1px solid var(--line);font-size:15px}
+.landing footer{padding:46px 0;font-size:14px}
+.landing .cv{max-width:820px;margin:60px auto}
+.cv h2{margin-top:44px}
+.brief,.shot{background:var(--surface);color:var(--text);border-radius:12px;padding:clamp(16px,3vw,32px);margin:25px 0;text-align:left;line-height:1.75;max-width:850px;word-break:keep-all}
+.brief>b{color:var(--ink);font-size:1.15em}
+.brief a,.case-section>a{font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.compare{display:grid;grid-template-columns:7em 1fr 4em;align-items:center;gap:9px;font-size:14px;margin:12px 0}
+.compare div{background:var(--line)}
+.compare i{display:block;background:var(--accent);height:12px}
+.shot img{width:100%}
+.shot figcaption{font-size:14px}
+@media(max-width:760px){
+.landing .intro,.landing article{grid-template-columns:1fr;gap:24px}
+.landing .metric{padding:0;border:0}
+.landing header>div:first-child,.landing nav,.landing footer{gap:12px;font-size:13px}
+.landing .brand{font-size:15px}
+.landing p{font-size:16px}
+.landing .intro{padding:48px 0}
+.landing .intro br:not(h1 br){display:none}
+.compare{font-size:12px}
+}
+@media(max-width:460px){.landing nav a[target]{display:none}.landing h1{font-size:7.9vw}.landing .brand{font-size:14px}}
+@media print{.landing header,.landing footer,.landing button{display:none}.landing .cv{margin:0}.landing .cv section{padding:14px 0}.landing .cv p{font-size:14px}.landing .cv h3{font-size:20px}.landing.dark{--ink:black;--text:black;--bg:white;--accent:#1256aa}}
+@media(max-width:460px){.landing h3 span{display:none}.landing footer{flex-wrap:wrap}}
