@@ -52,3 +52,42 @@
 @media(max-width:460px){.landing nav a[target]{display:none}.landing h1{font-size:7.9vw}.landing .brand{font-size:14px}}
 @media print{.landing header,.landing footer,.landing button{display:none}.landing .cv{margin:0}.landing .cv section{padding:14px 0}.landing .cv p{font-size:14px}.landing .cv h3{font-size:20px}.landing.dark{--ink:black;--text:black;--bg:white;--accent:#1256aa}}
 @media(max-width:460px){.landing h3 span{display:none}.landing footer{flex-wrap:wrap}}
+.review{padding:clamp(40px,6vw,76px) 0 28px;word-break:keep-all}
+.review h1{font-size:clamp(30px,4.2vw,51px);line-height:1.28;letter-spacing:-.06em;margin:16px 0 24px}
+.review>p{max-width:830px;font-size:clamp(16px,1.45vw,18px);line-height:1.8;color:var(--text)}
+.review .brief{border-left:4px solid var(--accent);max-width:none}
+.review .brief p{margin:6px 0 0}
+.review h2{margin:48px 0 18px;font-size:26px}
+.sequence a{display:grid;grid-template-columns:200px 1fr;gap:16px;border-top:1px solid var(--line);padding:19px 0;color:var(--text);font-size:16px;line-height:1.75}
+.sequence b{color:var(--accent)}
+.sequence b::after{content:" ↗"}
+.sequence a:hover b{text-decoration:underline}
+#home>.more{margin:24px 0;padding:20px;border:1px solid var(--line)}
+#home>.more summary{cursor:pointer;font-weight:bold}
+@media(max-width:680px){.sequence a{grid-template-columns:1fr;gap:6px}.review h1{font-size:29px}}
+/* Portfolio reading paths */
+.review h2{margin-top:38px;font-size:23px}
+.review>p{max-width:890px}
+.review .sequence a{grid-template-columns:190px minmax(0,1fr)}
+.review .sequence a:hover{background:var(--soft)}
+.case-top .lead,.review .sequence span,.case-top h1,.case-section h2,.work-content h3{word-break:keep-all;overflow-wrap:anywhere;text-wrap:pretty}
+.case-top .lead{line-height:1.75;color:var(--text)}
+.case-top h1,.review h1,.case-section h2{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+.case-top .proof{margin:18px 0 0;gap:8px 22px;font-size:15px;font-weight:650}
+.case-top .proof a:focus-visible,.review .sequence a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+[data-page]>.metrics{border-bottom:0}
+#world>.metric-note{padding:0 0 18px}
+#world>.metric-note p{margin:0}
+@media(max-width:680px){#world .metrics strong{font-size:clamp(16px,5.2vw,25px)}}
+#c-path{margin-top:28px}
+.case-content [id]:target{scroll-margin-top:10px}
+#k-range,#k-trial{margin:32px 0}
+#churn [data-kk-extra]{margin:23px 0}
+#churn [data-kk-extra] .proof{display:flex;gap:10px 19px;flex-wrap:wrap;margin:14px 0;font-size:14px;line-height:1.6}
+#churn [data-kk-extra] .proof a{color:var(--accent);font-weight:650}
+#churn [data-kk-extra] .table-wrap tbody th{background:transparent;text-align:left;color:var(--text);font-weight:550}
+#churn [data-kk-extra] .table-wrap tr>:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+#churn [data-kk-extra] .table-wrap{overflow-x:auto}
+#churn [data-kk-extra] .table-wrap table{min-width:0}
+@media(max-width:680px){#churn [data-kk-extra] .table-wrap :is(th,td){padding:10px 5px;white-space:normal;font-size:13px}#churn [data-kk-extra] .table-wrap tbody td{white-space:nowrap}#churn #k-options .table-wrap tbody td:last-child{white-space:normal}}
+@media(max-width:680px){.review .sequence a{grid-template-columns:1fr}.review h2{font-size:21px}}
